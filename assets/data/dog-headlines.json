@@ -1,10 +1,10 @@
 {
-  "lastSearched": "2026-11-09T11:01:04.768516+10:00",
-  "lastSearchedLabel": "09 Nov 2026, 11:01 AM AEST",
-  "weekCommencing": "2026-11-02",
-  "searchWindowStart": "2026-11-02",
-  "searchWindowEnd": "2026-11-08",
-  "searchWindowLabel": "02 Nov 2026 to 08 Nov 2026",
+  "lastSearched": "2026-11-16T11:09:49.064100+10:00",
+  "lastSearchedLabel": "16 Nov 2026, 11:09 AM AEST",
+  "weekCommencing": "2026-11-09",
+  "searchWindowStart": "2026-11-09",
+  "searchWindowEnd": "2026-11-15",
+  "searchWindowLabel": "09 Nov 2026 to 15 Nov 2026",
   "summary": "Headlines from the previous week.",
   "categories": [
     "Australian dog news",
@@ -232,70 +232,88 @@
   "groups": {
     "Australian dog news": [
       {
-        "headline": "Concern over corners at redeveloped $3.2 million greyhound track - ABC News & Headlines",
+        "headline": "Why we can't stop looking at dogs - and they can't stop looking back",
+        "source": "SMH.com.au",
+        "region": "Australia",
+        "date": "2026-11-14",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcTRFdnFHa1pVaUZib1NQUUVscmZMOXZMOFdLNHBnQmhSQ2RYaVk1TzdtdWFNa295MDZYMjEtdG1RdGsxUFBxUTdLNWtNTXEtRmpuamcxeTFLZUdWekVMTVc1aEhTNDBDeXEtZGhSSDlhdVZXYzA5bnNoNkdwTWQ2NVQxUFpEUHZRNWp1RnFvZm83T3lZY0VKQzZucnpycnRlN0JjWDBVMzV2RlVKZ1U0cXFPLWk4aXZNWjdxUnczMHczQQ?oc=5",
+        "publisherUrl": "https://www.smh.com.au",
+        "sourceFeed": "Sydney Morning Herald dogs"
+      },
+      {
+        "headline": "ABC 50/50 quiz: Testing your knowledge of 90s Aussie bands and cat people vs dog people - ABC News & Headlines",
         "source": "ABC News & Headlines - Australian Broadcasting Corporation",
         "region": "Australia",
-        "date": "2026-11-03",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNV00ybUIxR3pvVDdrRm5TamhFUmJveFZRbC15MlRINDRScmtrU3ZoNjR6WjZVS3U0aVYxSnE2TnNiTDctUTh4d3lyNWttMFBKeWQyaHhEazlnYU5zNDNFMTFDR1ZZRUNhSWtrMXp2Y2laNVRWUkJmNHFDa2p4MTJSNEd4SjN6U2o1QjNlN3F3WWNjem90NktxTFkxd0QxdEcxQl9jVnZPek01ZXllMmJZRw?oc=5",
+        "date": "2026-11-14",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE42MjZZdTJGX21IdFpFaGoxMEliV3VQcG9pN3BUMFFiNlVpQ0lVVEZmM1lQM1RlSVo5eC1oNlUxVGVXakkxamhFUnF0Xy1yNElrTC1nUmp1NmhFSmZkbnJxWnBOcGRJSTBQLTQzU1M4aw?oc=5",
         "publisherUrl": "https://www.abc.net.au",
         "sourceFeed": "ABC Australia dogs"
       },
       {
-        "headline": "'A nightmare for Pat Cummins': Why Khawaja claims are set to dog Australia captain",
-        "source": "Brisbane Times",
+        "headline": "Ironic insult as grandma's gross video of dog molester exposed",
+        "source": "The Courier Mail",
         "region": "Queensland",
-        "date": "2026-11-08",
-        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVmJ1eG5kV2Z0M1hNaXlDcjhqLVNQTkpsSk5IR2VBWWxyS00xc1o1LXluZVlxZFIxSTlOdEd3dkVvUHBtN3RKUnQ4VlZPd29CVTcySDg3dFFlMmkyXzVxaTJmdjRLU1pja3JjTWt6eHFSdWxTTTl5UGFTZmNLZC1hZWgzVzZOdlYyVExwUExIX3dtMVVYZ1FRb051NkZoMFd6ZVAwS1JGc2JHODRZaDNGUUpObnlrSkFvR210MGpKamprMzZFRnZNQmVES2JsVENwRmtiWmt1a1pXVEEtaDRGbg?oc=5",
-        "publisherUrl": "https://www.brisbanetimes.com.au",
-        "sourceFeed": "Brisbane Times dogs"
-      },
-      {
-        "headline": "Santa was rescued in the Canning Vale puppy farm raid. This is his new life",
-        "source": "SMH.com.au",
-        "region": "Australia",
-        "date": "2026-11-04",
-        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdDd1eEpKZ2FTTFJmUGRTWEFqTjlGdE1fM3dvOGhUMEgzeHAyUHRXM3pCVzhKZkJsaEZIbS1sSnJ3cWZ3eTRuQ3A2dkxvcDJhb0hWQ052X1pDUS1nbTZyYXYtakluc2x1MkN2S2ZnaVo2RjlkU19ORzVTSTNtZzk0dXlZRWJvaFJETW9qVW5meWRsV2Y1OHJIdFk2SmlNNVZHY2RZUlUwRGRsVlNTMHZ6VXdLV1FiUlItamhiV2FxeS1Pa3p1aVNyQmRJNlRnR2VZRHRXdHpEVkxMVmdvU2c?oc=5",
-        "publisherUrl": "https://www.smh.com.au",
-        "sourceFeed": "Sydney Morning Herald dogs"
+        "date": "2026-11-10",
+        "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQSWVSWFdZQkg4OVhlWUt4ZUcxVHUxUHE1N3ZmVEVwb3VNLWRJWjk2RHFxWTRvdE1qUzAtMTVyWFRFb2JmcjJxZ2RGWWlZYVRITW9rV2FtUnByQTRsRW1ycG5lbFlPZ1dSWWlvM3dVc1JSOXpmaUJtemNpZFJ6cnN0bTNVSkZ6WTVSbWtpTGx0MHhPR0Q0VUhNMmhQcEJyRUtRandOQm01R2FyOE9zVkhkX1A3bzNqbFlyMGRXLUE3UEFzYUxMMENaM0xwQ3puMXVVX0dQSFdZRTVmZHZPb1VoVEw0N3lzRkpvUVRCQU53NGRHYzlaRGg5T0ZaeFgxRDc1ODF0Um9hczExWG1URElueFF4WnQ5WTBrNHgybnhuTQ?oc=5",
+        "publisherUrl": "https://www.couriermail.com.au",
+        "sourceFeed": "Courier-Mail dogs"
       }
     ],
     "Queensland / local council dog weirdness": [],
     "Dog contests, shows and trials": [
       {
-        "headline": "Life After: A new leash on life for former prison officer-turned-dog agility trainer",
-        "source": "The Straits Times",
+        "headline": "National Dog Show draws record entries and over 2,100 dogs to Oaks for 25th anniversary",
+        "source": "FOX 29 Philadelphia",
         "region": "World",
-        "date": "2026-11-07",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNS1rd0RObW1MSXVWX2tEMXUzcUVxS25YaHdGWFZ0bERTNTc4cllUZzVRM3RNcUQwNDJNdUNwRGVfYWViRFpfS1VuMXgzY1NSMDlwVzZneVU3ekFPSW5naFF4azkwTC1iLVZjYzRoZ2pkdUVRZWFYTUNEYUw3cTZyM094eklSM0txbEJrYXAzRDRtRDllU3NvZ054Ym8yWUNhT2pNRU5OWnFBaURNUV9mcUFMWFNQLWNwSmhFV3lCQQ?oc=5",
-        "publisherUrl": "https://www.straitstimes.com",
-        "sourceFeed": "Dog agility obedience flyball"
+        "date": "2026-11-15",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTXItYVNUOWVEcHZNSkZnNkd4TGpYb2dzdDRBZW1IYW96UTd1eFZoMVY0aTBvems2amF5bkxOWFpGejIxTEF1a2JfSV9feTN3VTA1THhlOEhmdEtLN2hWMVlQZUtzVUQyQWZCdjJka25pbWtpQzNZVlZ2cC1BM2lEUER5RFRTbEE1UUFJQkpwOGM4VE1KVDVfREdmX0Y4VndMdVl1aA?oc=5",
+        "publisherUrl": "https://www.fox29.com",
+        "sourceFeed": "Major international dog shows"
       },
       {
-        "headline": "More than 2,100 entries set for National Dog Show's 25th anniversary",
+        "headline": "John O'Hurley and David Frei talk dog show legacy",
+        "source": "WGN Radio 720",
+        "region": "World",
+        "date": "2026-11-15",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSDR6YllXOXZ4QlVpY3lQNG9rVGxjdEtkaVNyNExYaVNLMXFTUGgzN2U2Q0NPcU9JakZONGM5REdqRl9MWlRSLVNqam5rN0xlWFFUbEUwVFhGS1FQam9OQ2RFMlY3bzBJam9LaExIakVyanhuOGo0d2ZBd3NIVXdwb0JTdnV6YXVJckY1emFMdndLR1BJS1RN0gGcAUFVX3lxTE5TZlNKUW54bEozLVB4VUZOMW1OSTV1NVJtVmc4RmkxX2pSS0VKbVNrd3A3OWswRkR2ZGMtVkNLNWtDendfMk82dExmc25hVzBPUjkxZzhxWXpSQXQ4b3JHQ0dqTTgwbXg1UE5LeWtibVBxRllmU1NKWmFCUjZ5UEFxbkd4OVFtMjZFblNYN3lnb2lieVFIMkMtWVo5dA?oc=5",
+        "publisherUrl": "https://wgnradio.com",
+        "sourceFeed": "Major international dog shows"
+      },
+      {
+        "headline": "National Dog Show Turns 25 With 3 New Breeds On Thanksgiving",
+        "source": "Forbes",
+        "region": "World",
+        "date": "2026-11-14",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMnk2Vl8zU0lOb2RzWVJ0by1SX2s3MC1aSHQwQThnaXFGeDJPYnhaQWNUeUxyelFwV0ltdEpCZF9WV1l0bndhLVM2Vktjd05BOHNrMHBSMnBBSGF1UUpSOENOcDA1UTJmU01MLWpkdVMzTHduZzJjNTY1OVhxNTBCOUl2VEMxY3J6Q0ZSSlFlU3JDWlJUcks4X00wME5jcVU5TTRj?oc=5",
+        "publisherUrl": "https://www.forbes.com",
+        "sourceFeed": "Major international dog shows"
+      },
+      {
+        "headline": "Everything to Know About the 2026 National Dog Show",
+        "source": "NBC TV",
+        "region": "World",
+        "date": "2026-11-14",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ycFN5T3VMY0RPRnIwWnJiVXQ3Ry1yTmpHWGkyM1JUWGlOZWNkVzI3a3dyRTNzb244X2FHbzRpWVN4Y2hlX2hQX0lzcTlGbEthSl9HSG5VakJGUVN5TmYxN0JyWmNlZUZzOVhfZ1hGN0pELXFhMXNyOEVMLXdMQQ?oc=5",
+        "publisherUrl": "https://www.nbc.com",
+        "sourceFeed": "Major international dog shows"
+      },
+      {
+        "headline": "National Dog Show returns for its 25th anniversary",
         "source": "NBC10 Philadelphia",
         "region": "World",
-        "date": "2026-11-07",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYWdjM2ROWV9XVG5HcDRORE5GSktuV25mWVZvMmF4M1NfbWFQMHNtZUZyWVIwNzlSamQwY1BDektuNUxnRmhnc0ZTY3E1VTNXVU5NclgzVGQwY0FmcFpMQzJSQjJ5TVk3TTBVejdHOFozWXlXaUNQb2pFOUUxLURVOGRSOGcxa0YtWl9JbzE0Zkc0em15VjlFbDZqX1ZkTmZiUW9ILVZGVzJqN09Ec1V0dXY4TUVvaFBXNFHSAcIBQVVfeXFMT0RWSjdIa1BuWFp5WE56OXZhY0tFZUtXNktnRm1pSU41aXNRSEhvazRySGZub2h1NWNjbkhRSEUzSjk2bDVmV0pLVUhmNjFZSHFfNEE1TVg5SXFzN3lKWktoTHhPZjZzU2FINFZ6dXNjWmNPeXhLNDFlMHVlX2NPSlZOSlExLVJ6VTRyWnFfbjhfb2FMSF83YVF4d3RON2pfcm5LWDc5TnYtcm9lOUtlMWswN3drNEtIaHY1MGtQLU9HOEE?oc=5",
+        "date": "2026-11-14",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWHBLSUg1T0JiOWpWZmwxdHhlR2lscGt1Z1o1OTNKRDU1SUxlVkxpV2VuV2RUa18wZVlkd2p1RHdjTHFTb3hwbkJjbHhtZko5a211YmZMamU1TTNrVjNpNEpkMlhUQVRDb3lkUzhQQ3F1dVF0a0JWY29Ga1lFVDlsTUx2V1h5Sl96dWdocVJGLVlYZE9TNWlmYklyaWpjUjZ2dDRPRkRRVjNPc2tsM3FjTnFWbkdEVkFIYWxoU3ZFQi3SAcgBQVVfeXFMT0g3elMyZFByNWg5TEFUbll0YXdrSkd5clVlZVhna0ZPOFF6YkpzWm1kUlNWVVFrZE51QW1ncHMtWS1jeUtyS25kUXk2VGYyMmYtSVFXRmt3bTFQM01vWnJFX19mTm5pVFV1MWNnWGkySDMtcnVxZjRRVVI5cUJkZkJRUDdoWExoeGQzNFRESlo4N0c2R1paZEExTFFOSXdOOGJfU0lmRFI2MnFwbGVqMHJHd1Y4cEQzM0toaXZhZmtZX0drc2hYRHE?oc=5",
         "publisherUrl": "https://www.nbcphiladelphia.com",
         "sourceFeed": "Major international dog shows"
       },
       {
-        "headline": "National Dog Show is just two weeks away in Oaks. Get your tickets now",
-        "source": "MoreThanTheCurve",
+        "headline": "National Dog Show 2026: When to Watch, Hosts & How It Differs From Westminster",
+        "source": "IMDb",
         "region": "World",
-        "date": "2026-11-02",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMFV1Q0RTdXZzbnU5ZER6amFldm81SlBKNEZwNnJnTWlXTGVsUVVBNnRwMllZZmszS0QyUDZqREo4X0N6bXpodnJrTVkyRUt5dXVOSm16Um80bnFvR3ZSZFNwWm5QQUY1aGlZeVNHMjdiajd2NEZ2RGJxNzdlbWxYOFhvQ2R0c2lHZ3FMUS1KM1lvN0FTdkY5ZDZXaG05TjFW?oc=5",
-        "publisherUrl": "https://morethanthecurve.com",
+        "date": "2026-11-13",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ibElxV0QwZ25XNHZ6aXRjbWdkY2J4VTZ5SnVzYms2Ul8zb3UyaHZqZUtCUG9fYTJ1V0IwZkpqQlJUQk1xRlZSRXNKaE0xR3dkaGVnSkZFa2FhbW5nUzdLcUU2cWRsUQ?oc=5",
+        "publisherUrl": "https://www.imdb.com",
         "sourceFeed": "Major international dog shows"
-      },
-      {
-        "headline": "All Energy 2026: Best in Show",
-        "source": "SolarQuotes",
-        "region": "Australia",
-        "date": "2026-11-02",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5VUE1zMlFIRjYyVU9vQ3pBT2NEWi0yOVd0UWNQTDFqbzZITEs4Um1jaEx3U19hbm5DTVVkSWcwM2kyNzg4M25VU3pCTzhIVmh4eERabEFlVmE3NndRMGdLaGJ4R0JqN0lvbm1PZkJjR2VCMVE?oc=5",
-        "publisherUrl": "https://www.solarquotes.com.au",
-        "sourceFeed": "Australian dog shows and contests"
       }
     ],
     "Dog societies, breed clubs and events": [],
@@ -304,113 +322,104 @@
     "Dog law, parks, councils and bureaucracy": [],
     "NT News best headlines": [
       {
-        "headline": "Report reveals $60m cost to carve up Barkly Council",
+        "headline": "Brook's BIZARRE costly dismissal",
         "source": "NT News",
         "region": "Northern Territory",
-        "date": "2026-11-06",
-        "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQTVBNNXZNdEpONWpPVi1kRmhmR2lVbTdONVFSRTdVNmVKRjVzVFBfU2NtdzdGZEg0VnJKU3lHZUxPaFdCUHpLWXQyX2t3c2o0X2hLMHBNMnMzcnF2cDFxaTA3UWhJOVpQcHRNVWREMzVJVmRTU3pLZy1qQ09GRjlla2RncFJidEdzX0tJeTFyUTJkNUgzZVVVT2tHbEtrVE5sbzBCbTRKMjRWQXVqZ2U0MmRUVTY4NU5BTkRZLXJFVTRweGtKYjgzdHpwUDVYYmlTZm9EYXFIRV91MFNFOHV4U3hNRWVOS2tRR2NLeFlB?oc=5",
-        "publisherUrl": "https://www.ntnews.com.au",
-        "sourceFeed": "NT News headlines"
-      },
-      {
-        "headline": "Moved on: Controversial ticketless AI parking fines banned",
-        "source": "NT News",
-        "region": "Northern Territory",
-        "date": "2026-11-08",
-        "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPY0JWVEQxLTVacTlSTlVSNEdqb1BTRXZweUhvTmd1Q0xuWDJWaXhMSDh4RkNUR0tTWFVXUE96blpEV2RXeFZhSVI2cGNiNjVtaE5GVk56Sko0dndhSkJCNnhLQW0ya2NFTzJsV3RPXzI4azR6RVUtOUIzU1NwNnpPTDJVRFVxR19SM0tvRWtzbFV1TmZZWk9KeWVkS090OWRFSWtfbURCUVB1YVNKbUxPRVIxdDRJNHdRdUZmYmNPQlpNTHB1RnMyT1kyY05yZ0luSkJpazFTalYxRGk0YmNGRGJpUGdiQklYZkxlYmRqb19JczVaWE1YR3Nwcms?oc=5",
-        "publisherUrl": "https://www.ntnews.com.au",
-        "sourceFeed": "NT News headlines"
-      },
-      {
-        "headline": "NEWS OF THE WEEK: Raye to headline BST Hyde Park",
-        "source": "NT News",
-        "region": "Northern Territory",
-        "date": "2026-11-08",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSFZ6QklUdXY3MTZacEEwdzlFRmgxVFBxY05FOHUwMU1hUURuTEpTRElxaWYxUmFWM2R0ak1HWXgzcWZnNkNlUXVMNHhMRUVGN3N1MFJsVGxyUmFIcUpHNFdEUjdmLUtic3UzT2lRaXg3NW1PQ2lETXVfeHB5SnVvMlRWb29Sb3NBbUpOY0NQWjAzc21OYS16TmpYRWRac19xWjVKZTlyRXpTVDh3RFZEX0dfc1hkYTMyUWxvQVQ5ZW93bXhr?oc=5",
-        "publisherUrl": "https://www.ntnews.com.au",
-        "sourceFeed": "NT News headlines"
-      },
-      {
-        "headline": "Huge Champions Stakes Day Preview with Katie McDonald and Campbell Brown | Punters",
-        "source": "NT News",
-        "region": "Northern Territory",
-        "date": "2026-11-06",
-        "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPN016aFR0NEVqY25TQzdPT3ZnQWtncGc1SVlkVkhVNTVMN0cyR3RiVlN2U3phYmtneDBSbFYxeVgwVzV3el83ZG1Ibk81bk9GSklLdkVaWTJhT2ZWZmpqVy1SSXF0X2F5dFRCZ0ZMZmNadGVJVy1fRW03SWQ1UnUzMWFUcW5ELUwtSklTRVphdWdUS1ZwbU1Ub2VJOC1mZDdNbDV1Z2hYNzYzaEFmdjY2VE81R1BaWG9mbzlETlFYUUF2QVpVeGx0eXEzNWQ1WGNOcGRVQkxVWXJrYl96YkNJaWljaVVfOTZraUxIdDBZdjRGVWF1d0ZV?oc=5",
-        "publisherUrl": "https://www.ntnews.com.au",
-        "sourceFeed": "NT News headlines"
-      },
-      {
-        "headline": "NT housing crisis sparks political blame game as 5,500 wait",
-        "source": "NT News",
-        "region": "Northern Territory",
-        "date": "2026-11-05",
-        "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNT3hOcXpjN0NKZlpkbmxSZFM5SjBOWDJMNzJqSko5aDlnQ3ZkTlJRdEIwX081SkRXQlA5ekRVZkZqLUk4WFhrcFZodzJPRGxDNUVJWFBJbHBrVy1wd1Y1S1M1aThWQUttbVJsQ2tKWkdLVEpsTzIwdVBkRjVaajZwSTFHcjhvVHptcVVsNF9uVXlzQzFtM1VTaVEwNVNMYmpqODI1Ykw3MTVWd2Y1c285c09jUWdUN2JyWmFjX2NFaE8wUU9meGczV1pVY3h5UHBkdloxWGVxLTNibWNfRjlVNWNlS3k3M041VnY1bXFYaEdqVjA?oc=5",
+        "date": "2026-11-15",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYlZUWWEyUlgzSXA3Z21iTkk5RVAwMF9nbGZlX2hZVW9uNDI0Y0MyRy1PbjkyT3Z3WXZLbnVvem92SFktX29Uakl1aDd3VC13TWluVTUzSTZQYWhqajZZT1FSU1doWkowUTlvang4cERQeXB5OXhqZFliOTRma2NPajdVeGE4UzN5dEF1bEFBNldkNzdxXzhCZ3phMU4td0p6aXV1MGJlZ0JoS3VCUFI4?oc=5",
         "publisherUrl": "https://www.ntnews.com.au",
         "sourceFeed": "NT News odd headlines"
       },
       {
-        "headline": "NEWS OF THE WEEK: Neve Campbell confirms Scream 8 return",
+        "headline": "NEWS OF THE WEEK: Amanda Seyfried shares sweet photo with estranged husband Thomas Sadoski amid divorce",
         "source": "NT News",
         "region": "Northern Territory",
-        "date": "2026-11-08",
-        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNV1RyY1lGSk1UX09VbUNoQmxBUzFnQzQ4aUpReFlSUWdtdG9HODNJRnU2dVc3SzVaSUMwU2o5ZkhKMGtLYVQ3Yy1FNnEyOVYzUUJfZWlFclJjZzdqXzUxUGstNnhYM3VtU2kxLWRLcWVqdEhyQ010OGhkMDdocTRZSlBDRWw0SVAzbW5kMktrcVNMYS1jU2o3LXlnLWtrSlhXN09LTXJCQ3Blbml5QVVzZjhycURxN29ubDMwREF0dVRqSmdGSjE0bGk3V1YyRkE?oc=5",
+        "date": "2026-11-14",
+        "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOVjl6c0NpdXBBLUJzUkZ4SmhZdVFKdFYyQXdhNFE5ODZyOUNNcGtaUUszSGhJNXV5bnljMzF1M29oalp5bEhhSy1peEp2RnhHWE82b05faXpNNWhERzJ0dC01cmlWRjdKTVVEa2VMcWpFOTVSY3h6YnNuUGU2VnE5UHdZWngyR3NMQVZPUDVYbUk2bE1LQjRCRU5JbUxyLVJBNFJEWnVYbDdzdWF4WkJ0bVFIam1GRVoybmtBaHQ3TmppOERJMDVoaTdJek5rQndEY1pUM1hwem8ydFZYRHQ2MUE0TTRDUm5GRG1ZZXRVTG5HdXVBOFNZU09Lc0pIRVVjNU0xR05GMkJ5OEhmTVE?oc=5",
+        "publisherUrl": "https://www.ntnews.com.au",
+        "sourceFeed": "NT News headlines"
+      },
+      {
+        "headline": "'Go f**k himself': Racing heavyweight's threats spark VRC reprimand",
+        "source": "NT News",
+        "region": "Northern Territory",
+        "date": "2026-11-14",
+        "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQbHZNN3pOdXE1VUlzWHAyVm1rbThOTFdOUWUwN0QzS3RBY011cUU1RFBNT1lXa2lUNERMZmpjbWxvdWRRSVE3ckk1cnYzbDRqS3R1azgxRnF6TXhBSjFWNWxJWFBERGZwLTdROHpLNW12MGtoY1k0Mm9zbHpCZ25PbGJEVWV0VjZSUzRwemhZZkJ2MThvOWJmSGpRT3NTcWk2RGJCOHdOMTBZLXlSTnhZSFA5SWl4S0hWMDdtZ1hNdFZ6MjYtQm5ieU4xcE0tMHp4eUNHTkY1NE56bm41b1hHUVpZcFNkdEVONEZsZlpRZkU1TkVrOHRPR0xGVzZJQQ?oc=5",
+        "publisherUrl": "https://www.ntnews.com.au",
+        "sourceFeed": "NT News headlines"
+      },
+      {
+        "headline": "Hold All Tickets: Group 1 Action at Sandown + Best Bets & more | Punters",
+        "source": "NT News",
+        "region": "Northern Territory",
+        "date": "2026-11-12",
+        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOb3JwTzVtZ0VGMnllQklJOGFTSGxrdW5xcEJKSFNKcGlNbzg2RXVqMVlEZ1hqU1BIVU5EY0pRRkNhSUFaSndoZWV1clhFbkpJQnR3TThCYVhOYVdNc1RjWE9oZUFPWkhwaEtQN3l4ZHUtOVB4OVM2Yklvai1mRlpaamZvZXJBSHFEaDJ1NEpJMTFtMUxlMmExSjFPTjVGT000OVdORkdPZ2E4M21EN2t6V29JRFhwX0N6dXdNOXVsbFFPMkR4WUZOUmhWbUhWSnhXcV9VZDk3cTBtanFlMkttb3hLbw?oc=5",
+        "publisherUrl": "https://www.ntnews.com.au",
+        "sourceFeed": "NT News headlines"
+      },
+      {
+        "headline": "NEWS OF THE WEEK: Thomas Markle detained for removing ankle monitor",
+        "source": "NT News",
+        "region": "Northern Territory",
+        "date": "2026-11-15",
+        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUkhnNXRLWHgxX0hsbjJGby1FaEI0UzBTR2dVWVhHVVRHN0tDY0hXRWY2dXZ0MWRlRlp3RE5fM2xBVkFocFBQMHlRemtQMkdoTjJlRU45MlF0TG1xa1ZDLXNSUk5QOVRrVXdpTU40ZXpsOG1CYmNOUlFuSzhyTDd4UlpQRzY1emY5VElaVmVpR0NGXzBHb1hmN0x2NHFyZU5NSmVkaTRoXzdEOFpCdjlaTjduZjFqWFlMRmk5b3U5VklrWHdndjhJWVpwei16cnhoSDFWQmNqcVRVLXB1c2c?oc=5",
+        "publisherUrl": "https://www.ntnews.com.au",
+        "sourceFeed": "NT News headlines"
+      },
+      {
+        "headline": "'Hard to believe they didn't know': England great calls out Aussie quicks",
+        "source": "NT News",
+        "region": "Northern Territory",
+        "date": "2026-11-15",
+        "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOdEZxaXJURkJUZ2RGdnhWUDVYb3hycm9QcnYxZFQ4VDIwcGRUU2FaVEFzVlhSZ3VPTW9kYTR3Y3pMVll3VWxzWWVLSklJUjFlSVd0Sl9NcHVJbDhzM2U1U21JX1V1MEVfMXh4dENTNU1ibGlBcDVCWTFCNDRyT20tVnVLZS1wWGxKeDRlZ3pCeE5EdzZfd1RXMHhHRjNnNHkxMDdyeF9lalpBN1JVbjRObXJhREJqVm9fd1dEVWhiNUgxbElyeS0yX3FFMlR1VzJHbzZibUdCWk50LUpPaTh0ZTBsWnAxN2NsQ2xMR2pLY3BBVGc2RW93SXA5VllNaURIcXE4Vk16bHFZTEtKU2xDRndfMDE4UkpuY0Nr?oc=5",
         "publisherUrl": "https://www.ntnews.com.au",
         "sourceFeed": "NT News headlines"
       }
     ],
     "Dogs, aliens and odd skies": [
       {
-        "headline": "\"Is going to try and throw a Hail Mary\": UFO researcher says Trump's midterm loss might lead to \"catastrophic disclosure\"",
-        "source": "Soap Central",
+        "headline": "AI flying-cube video ruins UFO disclosure credibility",
+        "source": "Cybernews",
         "region": "World",
-        "date": "2026-11-07",
-        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQaDFYR2FLZ2szVzZKLXBVUVprQjRhRHFZVlNfV2lmNXVNbjJMbGtDaFY1c1ZoSFVHeXZDVEpTSGVVbHhIVnM5YkRORVRVa3k0Y1N0dUo3ZC1ZekZmZmFCZXN3WXhwaUlQbE9yN2x3cFRpRnQ2LUFWbDdOMTJIQXVfTTE2elZiWGF4NU5scVNyYVFUei1RT0VwQ2c4akpXSjRIT3FZRjd2b0FEZU82V3ZhbFVqT0lHOUg2d0NEVEpPYTJyNml2eVAwd25YMzJCNFBVOHV2LXU1M0Q3TmpoaWdn?oc=5",
-        "publisherUrl": "https://www.soapcentral.com",
+        "date": "2026-11-13",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ITnJOYVlJVUl0QzhDVnZLRFZaek1TYkxKamNhTkdYREFJZHdPRDRiSUkydlhUX2Flcm54SVVMN0toNlVBYzdNbkdGSW1QeGVmV21HeVo5aV9WYV94Vmc5QU9OYWZwYkpJay1JV0ViU2Jidw?oc=5",
+        "publisherUrl": "https://cybernews.com",
         "sourceFeed": "World UAP and UFO headlines"
       },
       {
-        "headline": "UFO Researcher Jon Stewart Says Trump Could Make a \"Hail Mary\" Disclosure Move on Aliens",
-        "source": "FOX 32 Chicago",
-        "region": "World",
-        "date": "2026-11-07",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBkNGFpUUVDSnI2aWVQSXNxSk9HbUVWS0FvbWZaRkVvWWhwdlFlRE5aM1RVZG5qWVpWYlRrVWZic25jN0xlU3RneXJSc1NFMC1Vd3dhbzBJMENvTHBjb2tSRTNfUG9kd9IBa0FVX3lxTE9JUF9mYXRjbDJENkg2V3IxS3d5Y2YtRXo5MEJOekJRX3dsTGJtNVpYMF9GZkFBWU9IQW5HLUNuWUxpZGZOR0NIemsxYUowODFuMGtSRTVpTjJrdTJTeXRGLWRBOGs1UV83NE9N?oc=5",
-        "publisherUrl": "https://www.fox32chicago.com",
-        "sourceFeed": "World UAP and UFO headlines"
+        "headline": "Netflix alien film comes to beachside town",
+        "source": "Sunshine Coast News",
+        "region": "Australia",
+        "date": "2026-11-13",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxON0NyZE1ycVN4OFI2Njltb000dkx4dXYxSmpMS2VHbDRwMXh3S0N2dXE2TFI2V0R0Mk5YaFgxaWxyU0pETjBlR2NZU3JydDRrdGJBMXAwUUxDaTYzTW5SbEZYa2Njdnpqcy1hVjY1cTI1RnNZZGlWNWpBaVBINkI0RjhHTWxHemxCcHh6SmVZN2NDOWJyd1E?oc=5",
+        "publisherUrl": "https://www.sunshinecoastnews.com.au",
+        "sourceFeed": "Australian UAP and UFO headlines"
       },
       {
-        "headline": "UFO Expert Actually Thinks Donald Trump Will Reveal Live Aliens and 4K Spacecraft After Midterm Loss",
-        "source": "International Business Times UK",
-        "region": "World",
-        "date": "2026-11-07",
-        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcVlQdE1pU0lOcThITlh6eENUUzhUYXVvVmtuRkd2eXRuRlV4Zzdkd3RWRHJCUERxVWVPdDI3YWZfcElLbDlUSURlS3VOSkJlMUpROWxYejlKdzdTZ2lYSFBnRl9aZEoxY09YMUJ4MWdPOENUVlh6NGE1TVd5WjBBN3dSeTZVTkhNUG9GMGUxOWRjOC1JcFAxYnN1UE9WZTlhMXQ5V1g5dHBGcnp4YXZWRzdka09FbVBjYkhhN01nZHpXUFc0WDh0QlJ3?oc=5",
-        "publisherUrl": "https://www.ibtimes.co.uk",
-        "sourceFeed": "World UAP and UFO headlines"
-      },
-      {
-        "headline": "\"Like a praying mantis-type insect\": UFO expert breaks down four types of aliens following government disclosure",
-        "source": "شبكة تواصل الإخبارية",
-        "region": "World",
-        "date": "2026-11-07",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5WRGR4WkdkSVdjbFlfZVF3dlhjSDIxVlZLbjRMdWRsNXU3eVUwMldPM0lwT01rRUZPRHZRc1pOM1dWV21GSDdGM1Y0RTFBVG5Ncm1N?oc=5",
-        "publisherUrl": "https://twaslnews1.twaslnews.com",
-        "sourceFeed": "World UAP and UFO headlines"
-      },
-      {
-        "headline": "Splinter: About Hillary Clinton, Tom DeLonge and UFO Disclosure",
-        "source": "Jezebel",
-        "region": "World",
-        "date": "2026-11-05",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB6dE5NNlVwM3F0TnZuU01EdEZSSW94ejZGSGxkZktoVVBhem1PSHlBRk9VT2JaeTNRRFRkelVGRmJMUmJLRXV4Q0s3S3A1eFVwdXFVbUxGYXhPblpUckJ0dnRRcUtZNmFtOTllNkphMFVqdw?oc=5",
-        "publisherUrl": "https://www.jezebel.com",
-        "sourceFeed": "World UAP and UFO headlines"
-      },
-      {
-        "headline": "Key UAP advocates reelected in 2026 midterms",
+        "headline": "Trump's UFO Files: What's Being Hidden From the Public? | Backscroll",
         "source": "NewsNation",
         "region": "World",
-        "date": "2026-11-05",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMHh0dWZzUUwtclZvVG1MYmszWHlFSDZXUkg5WVhQbzg0dUJROGF3NUZqRXBqR2NSVzBtUlJYVzhJT3ZvYlZIdTB4VGpQZXZsVV9JZDBjUUttcGM1Z1J1LUtjUEpYdllxVnQ3Szk5LUIwbFMwbUE2SjRodU9sNWhHSmZYVzhZUko4YVIyclctSmpXWmRzalc2MUprcXZRbkNQNmFMMDBid9IBrAFBVV95cUxQUDJXTnZlV3NDR1JiekNZeFZtV045eEk3R3RTc3dWTlM4QkhsZFVqT3IwcTBjbXN2WHZQTkhSckxuRXNXNTlRbVJ2ZURPNjJzd3lBeHF6RXdRZ3pKN1VvNmVfd2k4ZGxJNnRDbmlPY3dzMWVGd0paR19VMVVNVjFrb2xzUzBxbnYwWGg2aFQ4bjFPeFdmWHdudlFrZWRnbkZ2UjZlZEdaaHd0MUUx?oc=5",
+        "date": "2026-11-13",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaWo0WjA5VjlhUExEdkhRdWh2SjRMcDVfbm5mbTB5SmZJYTRweGtubVh2SnNmTXc1TXhTN212b1B2VWQ2X3h4RHcxUjI1NmhtN1Fnal9RY1ZlbDN5c1pXWnRGNlluRGRSOGpPTzBfanMwdTRZWWJINVg4V1k3X3FoVkR3aUYzeU5yVVFmWGdBc2JyREpwdTBqUEdrYVZPanVhTW9KdkVPMDRwUUlRbHYyVndUUzBSR2RCdXfSAb8BQVVfeXFMTkswUGVkOWh6NVRfRTh0M1NoMVNvTnpxZmdRdDJOaURLQVc3OHY2UVVwTjZ6ZENVSzNKVW54Z3NYZGZaTno3REU1Ni1Qai1VS3hZRFBpdzFXWUxFMFFjSEp6azlsb1lodFE2NlhPSFlpQVRsNjlOdS1vMHZlc1d2Tm45dlFsZzVXMWZSamdjUnpMRTlPaTExTmhyamNKcUlXTUw2Vkhwa0F1Mk8zbGp0Y2VfUjRHVXQ2SHJGUDhGM1k?oc=5",
         "publisherUrl": "https://www.newsnationnow.com",
+        "sourceFeed": "World UAP and UFO headlines"
+      },
+      {
+        "headline": "The 30th Rung: LA Marzulli Says Roswell UFO Disclosure Has Reached a Turning Point",
+        "source": "Charisma Magazine Online",
+        "region": "World",
+        "date": "2026-11-11",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaUdDSzh6Vi1ERnJIWDh4U2R6M0JyZzBfYW1qYk40TkdVVmJCaldjRGNGZzNqX05RbjJ3UldBaWNVb2U3OGRvWU5QbVJEOFBzanBUT3dHTlhrUi13VG1PbC1sdXlfMk11ZHdFQnZtSWh0ZlZyc0lXcFJiUGxhV1h3Um0wNGtTWUtuWWhyS1h5NlVtXzdMNmEwbm96SkdSUzBKUDVGNC1XX2ZLelotNU41ZmhzOA?oc=5",
+        "publisherUrl": "https://mycharisma.com",
+        "sourceFeed": "World UAP and UFO headlines"
+      },
+      {
+        "headline": "What's Really in the Government's UAP Files?",
+        "source": "Yahoo",
+        "region": "World",
+        "date": "2026-11-10",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSVZlamxMQjdSUmY2SlNUQzFRdVRDWF9sTDNwSmlBNC1hVFVpaXlWV0t3ZXdfeUpvZHRZcFVUeFBrbWhmbzZZcEVxajEtbG9sdGlOX0tZZm5uaXVFSUZ5cWtZcV9PajRVeE5XVGtqTktYeWk0MEI1N0c4Ti1QelYtcXNnb1NzVnFTUHhuU0w0Q2NEQQ?oc=5",
+        "publisherUrl": "https://www.yahoo.com",
         "sourceFeed": "World UAP and UFO headlines"
       }
     ],
@@ -421,63 +430,71 @@
     "Absurd headlines / pun headlines / NT News-style comedy": [],
     "World dog news": [
       {
-        "headline": "Scared rescue dog Rio becomes crime-fighting star",
+        "headline": "Dog control order could extend to country parks",
+        "source": "BBC",
+        "region": "Europe",
+        "date": "2026-11-10",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1dE5pNGFyOGF6YmtMRGEyT1BERVA0YnM4bnBrRE9VR25ZY3U0T2hCVkJULWR0QXF4ZlZtVF9la1o1NldOUEJtRWRNTXpLeHNYUmthWEsxVldTLXc?oc=5",
+        "publisherUrl": "https://www.bbc.com",
+        "sourceFeed": "European dog news"
+      },
+      {
+        "headline": "Man who left dogs without water given 10-year ban",
         "source": "BBC",
         "region": "UK",
-        "date": "2026-11-07",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04NFRKX3h1dG1iQ1lLTm5weHhDZ25Xclp3QnpYU0g3OG82OXBVN3B3SUpXSzJRWnNhOENwSjliTWFPemRUQXFzX3MyZ1dHby1ReUZVNUtoZ2V6bEU?oc=5",
+        "date": "2026-11-15",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmMlZlQUo5Z05TSC1TdURabDQ5YXNtejBYUFEwTDZXeU5SMmRKNmE4bmhzNVVtSXptREM2QXBhOXRWMzY4YlNGR1FLVG5MNUZ4NTRWbnRyekxrWWM?oc=5",
         "publisherUrl": "https://www.bbc.com",
         "sourceFeed": "BBC dogs"
       },
       {
-        "headline": "The Hampshire charity assistance dogs 'serving those who serve us'",
+        "headline": "Dog finds God: Lance the Lab cross joins clergy",
         "source": "BBC",
         "region": "UK",
-        "date": "2026-11-06",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zMC1iVHpJTTVaOU4zWlllVGQyTDJrcGlqaExISzhpaDRtTWlONW5rcC1UVlluR1ZNcnR6Mk81OFpKV1h3ajJfaldZX2xHeGd1NEJEYk96Mm5IX0U?oc=5",
+        "date": "2026-11-15",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE84S2EyZWdCdjFfWjdOU21DcjZfdVE3UE5ZWDFUQlZuVnRkekZYbjNITW5GakpESnpxeTlTVFkyUXNkZnM5TVJTR0NBcEd0WkthUmhSMTR5TUxCQTg?oc=5",
         "publisherUrl": "https://www.bbc.com",
         "sourceFeed": "BBC dogs"
       },
       {
-        "headline": "Merck gets US FDA emergency use nod for treatment of screwworm in dogs",
-        "source": "Reuters",
-        "region": "World",
-        "date": "2026-11-04",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOM01TazRqQ1ZjeC1WZUQwcjhDVlgyckhiMWpHNVpYcF9hRFlGNjhwYVFRdjBxWlg5VmNBRXUxSEp4Z0VDS2VYa2JvcnA0VHJCTmhHdHotWk5WYjJCM05EeTN2NFZmSi1TTm5VNVE4b0dDZ1VPblpybzU2TnVaQ21RSWVfY1NSQ08xZTg3emVTakUyeDZpRUFyMEVqTm9GTUtGQzBIYTBOZkdiUnlmTVNwQVRQclZ4b2VwOXg5cDdlQV8tbTUtS1VtNzRkdmE?oc=5",
-        "publisherUrl": "https://www.reuters.com",
-        "sourceFeed": "Reuters dogs"
-      },
-      {
-        "headline": "Dog fight trainer banned from owning animals for 15 years",
+        "headline": "Dog charity celebrates century on the road",
         "source": "BBC",
         "region": "UK",
-        "date": "2026-11-06",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jMjItUU1DSnBOQzZxVlpTREV4NnNNUWpWUHA3NTN4SWdVTFh5UnZvSlpqZU41OWl2MTR5cGV0WFlNT19KMFFlUmJESERIaXkwcjF3NURVTHpOdXc?oc=5",
+        "date": "2026-11-14",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxNUxEWC02TDNaOGVDWE9xal9LZTZEZk1ScVBQeW5HcUtLd0JqTGNXWEVfUE5OM3Nvdy1EQkRCOGxYVG0tVHdGSGgxUlRrRmxSbE9ndzk5S1FHQVE?oc=5",
         "publisherUrl": "https://www.bbc.com",
         "sourceFeed": "BBC dogs"
       },
       {
-        "headline": "TV singing contest winner admits illegal dog breeding",
+        "headline": "'Dogfather' having time of his life on Strictly",
         "source": "BBC",
         "region": "UK",
-        "date": "2026-11-06",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tS0V1a0lWUmxnZmw2YVZuanhueGdEeWFkZ2F3WkpkV1VROHlNWENRNGxjNHRsRy0zMVNhUExOcHR4VFAtWW9BQkJSV296dUpkT3NveUxabjI5WEU?oc=5",
+        "date": "2026-11-13",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lY3FmcXFiVWp4OE96cmVXaE92cTYxUjd0Tm9kWEN6UDZGM05iMzFKbHdlTWdPaU0zRmdPLXNWbVNjOUZFbkFtZDl5UTVabUZ2YVhoMjBxRkRDMkE?oc=5",
+        "publisherUrl": "https://www.bbc.com",
+        "sourceFeed": "BBC dogs"
+      },
+      {
+        "headline": "Dog injured in electric motorbike hit-and-run",
+        "source": "BBC",
+        "region": "UK",
+        "date": "2026-11-13",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CR0lWcm1seXItVHU0YjB0QnJtYlhqay1WTVpfb1g4SGprOURwUVlkNEh4TWdaeWhZX0EzRG42LVhaOHAteDJWekE1OGltbjFzMEtKcmRVMXIyblk?oc=5",
         "publisherUrl": "https://www.bbc.com",
         "sourceFeed": "BBC dogs"
       }
     ]
   },
   "notes": [
-    "ABC Australia dogs: skipped heavy/scarebait item in Australian dog news",
-    "ABC Australia dogs: skipped heavy/scarebait item in Australian dog news",
     "Brisbane Times dogs: skipped heavy/scarebait item in Australian dog news",
-    "Courier-Mail dogs: skipped heavy/scarebait item in Australian dog news",
-    "Courier-Mail dogs: skipped heavy/scarebait item in Australian dog news",
-    "Courier-Mail dogs: skipped heavy/scarebait item in Australian dog news",
+    "Sydney Morning Herald dogs: skipped heavy/scarebait item in Australian dog news",
+    "The Age dogs: skipped heavy/scarebait item in Australian dog news",
     "NT News headlines: skipped heavy/scarebait item in NT News best headlines",
     "NT News headlines: skipped heavy/scarebait item in NT News best headlines",
     "NT News headlines: skipped heavy/scarebait item in NT News best headlines",
-    "BBC dogs: skipped heavy/scarebait item in World dog news",
+    "NT News headlines: skipped heavy/scarebait item in NT News best headlines",
+    "NT News headlines: skipped heavy/scarebait item in NT News best headlines",
+    "NT News odd headlines: skipped heavy/scarebait item in NT News best headlines",
     "BBC dogs: skipped heavy/scarebait item in World dog news"
   ]
 }
